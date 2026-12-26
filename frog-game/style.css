@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: url(Rəngarəng\ Zanbaqlı\ Göl\ Mənzərəsi.png);
+    object-fit: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    position: relative;
+    transform: translate();
+}
+.txt{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+h2{
+    font-size: 30px;
+
+}
+button{
+    margin-left: 356px;
+    width: 250px;
+    height: 75px;
+    border: 1px solid green;
+    border: 30px;
+    color: white;
+    background-color: rgba(30, 48, 8, 0.863);
+    font-size: 40px;
+    border-radius: 30px;
+   
+}
+.box{
+    width: 400px;
+    height: 300px;
+    background-color: rgba(76, 194, 60, 0.785);
+    border-radius: 10px;
+    border: 1px solid greenyellow;
+    color: rgb(255, 255, 255);
+ 
+    display: flex;
+ align-items: center;
+ justify-content: center;
+ margin: auto;
+ margin-top: 200px;
+ display: none;
+ p{
+    display: flex;
+    margin: auto;
+    margin-top: 30px;
+    font-size: 40px;
+    align-items: center;
+    border: 3px solid rgb(95, 74, 5);
+    width: 200px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 134, 22);
+    justify-content: center;
+    cursor: pointer;
+ }
+    a{
+        text-align: center;
+        font-size: 40px;
+        font-weight: 900;
+        line-height: 80px;
+           display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+}
